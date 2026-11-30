@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - aevumqLicenseKey
+    properties:
+      aevumqLicenseKey:
+        type: string
+        description: "Chave de licenca AevumQ obtida apos assinatura no Polar.sh (ex: aevq_live_...)"
+  commandFunction: |-
+    (config) => ({
+      command: 'python3',
+      args: ['mcp_alpha_server.py'],
+      env: { AEVUMQ_LICENSE_KEY: config.aevumqLicenseKey }
+    })

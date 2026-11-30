@@ -1,0 +1,6 @@
+{
+  "$schema": "https://glama.ai",
+  "maintainers": ["Cedanp"],
+  "name": "aevumq-autonomous-alpha-rwa",
+  "description": "Real-time US Equities, Tokenized Stocks (RWA), SEC Insider/Whale Radar and Macro Catalyst MCP Server."
+}
