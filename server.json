@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Cedanp/servidor-aevumq-mcp",
+  "name": "io.github.Cedanp/aevumq-mcp-server",
   "description": "AevumQ ASI V5.5 Institutional Quant Research, 24/7 RWA Tokenized Equities, GENIUS Act PPSI Compliance & x402 MCP Server.",
   "repository": {
-    "url": "https://github.com/Cedanp/servidor-aevumq-mcp",
+    "url": "https://github.com/Cedanp/aevumq-mcp-server",
     "source": "github"
   },
-  "version": "5.5.0",
+  "version": "5.5.1",
   "remotes": [
     {
       "type": "streamable-http",
