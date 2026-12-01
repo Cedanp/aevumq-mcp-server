@@ -1,28 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Cedanp/aevumq-mcp-server",
-  "description": "AevumQ ASI V5.3 Autonomous Alpha, US Equities, RWA Tokenized Treasuries & SEC EDGAR Whale Flow MCP Server",
+  "name": "io.github.Cedanp/servidor-aevumq-mcp",
+  "description": "AevumQ ASI V5.5 Institutional Quant Research, 24/7 RWA Tokenized Equities, GENIUS Act PPSI Compliance & x402 MCP Server.",
   "repository": {
-    "url": "https://github.com/Cedanp/aevumq-mcp-server",
+    "url": "https://github.com/Cedanp/servidor-aevumq-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
-  "packages": [
+  "version": "5.5.0",
+  "remotes": [
     {
-      "registryType": "pypi",
-      "identifier": "aevumq-mcp-server",
-      "version": "1.0.0",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "AEVUMQ_LICENSE_KEY",
-          "description": "Polar.sh license key (aevq_live_...)",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
+      "type": "streamable-http",
+      "url": "https://aevumq.vercel.app/api/mcp"
     }
   ]
 }
