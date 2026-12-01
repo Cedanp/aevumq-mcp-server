@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cedanp/aevumq-mcp-server",
+  "description": "AevumQ ASI V5.3 Autonomous Alpha, US Equities, RWA Tokenized Treasuries & SEC EDGAR Whale Flow MCP Server",
+  "repository": {
+    "url": "https://github.com/Cedanp/aevumq-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "aevumq-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "AEVUMQ_LICENSE_KEY",
+          "description": "Polar.sh license key (aevq_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
